@@ -13,6 +13,13 @@ export default function Home() {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <header className={styles.header}>
+        {/* <nav className={styles.navbar}>
+          <ul className={styles.list}>
+            <li>Home</li>
+            <li></li>
+            <li>About</li>
+          </ul>
+        </nav> */}
         The KJ Store
       </header>
       <main className={styles.main}>

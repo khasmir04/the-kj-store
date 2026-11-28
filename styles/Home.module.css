@@ -21,6 +21,22 @@
   padding: 20px;
 }
 
+.navbar {
+  font-size: 1.2rem;
+}
+
+.list {
+  max-width: 1280px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  gap: 1rem;
+  border-bottom: 1px solid white;
+}
+
 .footer {
   font-size: 2rem;
   background: black;
